@@ -1,0 +1,53 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! English, Українська or Русский are all fine.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: |
+        1. Opened a zip archive with Enter
+        2. Pressed F5 on a folder inside
+        3. Expected the folder to be extracted, got an error "…"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ExoCommander version
+      description: ExoCommander → About ExoCommander
+      placeholder: "0.11.1"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon (M1, M2, M3, M4…)
+        - Intel
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installed with
+      options:
+        - Homebrew
+        - Downloaded zip
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots or anything else
+      description: Paste a screenshot here, if it helps. Please hide private file names.

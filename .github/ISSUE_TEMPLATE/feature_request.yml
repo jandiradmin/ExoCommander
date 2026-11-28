@@ -1,0 +1,21 @@
+name: Idea or missing feature
+description: A Far Manager / Total Commander habit you miss, or anything that would make ExoCommander better
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, Українська or Русский are all fine.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like
+      description: What should happen, on which key or menu item?
+      placeholder: "In Far Manager Alt+F7 does …, I'd like the same here."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you
+      description: What do you do with files that this would make easier?
