@@ -6,3 +6,6 @@ contact_links:
   - name: Website
     url: https://exocommander.top
     about: Download and overview
+  - name: Security problem
+    url: https://github.com/jandiradmin/ExoCommander/security/advisories/new
+    about: Report a vulnerability privately, not as a public issue
