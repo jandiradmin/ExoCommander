@@ -76,6 +76,18 @@ Signed with Developer ID and notarized by Apple: it opens without warnings. Univ
   </tr>
 </table>
 
+## FAQ
+
+**Is there a Total Commander or Far Manager for Mac?** ExoCommander is a native dual-pane (orthodox) file manager for macOS built on the same ideas: two panels, F-keys, `Insert` to select, a command line. It is not a port, and it is an alternative to Finder, Midnight Commander and Double Commander as well.
+
+**How do I open rar or 7z on a Mac?** Press `Enter` on the archive: it opens like a folder, and `F5` copies out only the files you need.
+
+**How do I batch rename files on a Mac?** Select them and open File → Multi-Rename: masks, a counter, find & replace, regular expressions, with a preview.
+
+**Is there an SFTP client?** Yes, built in: `⌘K`, with your SSH keys and `~/.ssh/config`.
+
+**Does it run on Intel Macs?** The app is universal and the Intel version passes the same automatic tests, but it has not been tried on a real Intel Mac yet. If you have one, please [tell me how it works](https://github.com/jandiradmin/ExoCommander/issues).
+
 ## Feedback
 
 Found a bug or missing a Far Manager habit? Open an [issue](https://github.com/jandiradmin/ExoCommander/issues).
